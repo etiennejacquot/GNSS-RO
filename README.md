@@ -1,12 +1,10 @@
 # GNSS radio occultation: spherical-symmetry errors
 
-Code for a three-part study of GNSS radio occultation (RO) retrievals. The question:
-when does the spherical-symmetry assumption in the standard Abel inversion cause errors,
-and can they be corrected?
+Code for a three-part study of GNSS radio occultation (RO) retrievals studying the spherical-symmetry assumption in the standard Abel inversion.
 
 - part1 - Abel inversion of COSMIC-2 bending angles to refractivity, checked against
   the CDAAC retrieval and synthetic profiles.
-- part2 - error analysis: COSMIC-2 compared with ERA5, and a 2D ray tracer through
+- part2 - error analysis: COSMIC-2 compared with ERA5 and a 2D ray tracer through
   ERA5-based atmospheres to isolate the effect of horizontal gradients.
 - part3 - corrections: physics-based baselines, then machine-learning models trained
   on the ray-traced cases.
@@ -21,7 +19,7 @@ Python 3.12.
     .venv/bin/python -m pip install -r requirements.txt
 
 ## Running
-Each part runs from its own folder, since paths are relative to it:
+Each part runs from its own folder:
 
     cd part1
     ../.venv/bin/python -m pytest -q
