@@ -1,0 +1,10 @@
+numpy>=1.26
+scipy>=1.11
+xarray>=2024.1
+netCDF4>=1.6.5
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.5
+cdsapi>=0.7
+pytest>=8.0
+eccodes>=2.37
